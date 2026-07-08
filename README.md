@@ -25,11 +25,6 @@ se muestra directamente por consola.
 Lo más fácil es abrir la carpeta del proyecto con **IntelliJ IDEA** o **Android Studio**.
 El IDE descarga solo las dependencias y después se ejecuta desde el botón de Run.
 
-También se puede correr desde la terminal (si tenés Gradle instalado):
-
-```
-gradle run
-```
 
 ## Ejemplo de salida
 
